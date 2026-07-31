@@ -18,8 +18,7 @@
 - 🌱 Currently learning **Robot Framework & Test Automation**
 - 🛠 Daily tools: **Python, MySQL, Postman, Docker**
 - 🎯 Goal: Complete cooperative education / internship as a **Software Tester / QA Engineer**
-- 📫 Reach me: **markmaymas@gmail.com** | [GitHub](https://github.com/damonspado/damonspado)
-
+- 📫 Reach me: **markmaymas@gmail.com** | 
 ---
 
 ## 🧰 Tech Stack & Tools
