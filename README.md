@@ -55,7 +55,7 @@
 > **"Quality is not an act, it is a habit."**
 
 - 💌 Email: markmaymas@gmail.com
-- 🐙 GitHub: [github.com/YOUR_USERNAME](https://github.com/damonspado/damonspado)
+- 🐙 GitHub: [github.com/https://github.com/damonspado/damonspado]
 
 
 <p align="center">
